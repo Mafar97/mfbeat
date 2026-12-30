@@ -1,0 +1,41 @@
+{
+  "name": "mfbeat",
+  "productName": "MFBeat",
+  "version": "1.1.0",
+  "description": "MFBeat: crie bases e musicas sem precisar saber musica",
+  "author": "Mafar97",
+  "license": "UNLICENSED",
+  "main": "app/main.js",
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "io.github.mafar97.mfbeat",
+    "productName": "MFBeat",
+    "copyright": "Copyright (c) 2026 Mafar97",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "app/**/*"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "MFBeat-1.0-portatil.exe"
+    }
+  }
+}
